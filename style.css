@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 2rem;
+  background-color: #fafafa;
+  color: #333;
+}
+
+h1 {
+  color: #2c3e50;
+}
+
+button {
+  padding: 10px 15px;
+  margin: 5px 0;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+#recipeOutput {
+  font-weight: bold;
+  margin-top: 10px;
+  color: #16a085;
+}
